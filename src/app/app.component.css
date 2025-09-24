@@ -1,0 +1,11 @@
+.glass-card {
+    background: rgba(255, 255, 255, 0.2); /* semi-transparent white */
+    backdrop-filter: blur(10px); /* blur effect */
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 20px;
+    color: #fff; /* text color */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  }
+  
